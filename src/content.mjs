@@ -11,9 +11,9 @@ export const site = {
 export const contact = {
   "name": "Vexil",
   "email": "proyectos@vexil.es",
-  "phoneDisplay": "616 048 109",
-  "phoneTel": "+34616048109",
-  "whatsappNumber": "34616048109",
+  "phoneDisplay": "682 377 978",
+  "phoneTel": "+34682377978",
+  "whatsappNumber": "34682377978",
   "addressLocality": "El Campello",
   "addressRegion": "Alicante",
   "addressCountry": "ES",
@@ -3200,7 +3200,7 @@ export const nosotros = {
     },
     {
       "q": "¿Cómo se pide presupuesto?",
-      "a": "Por el formulario, WhatsApp o 616 048 109. Con fotos, medidas o archivo basta."
+      "a": "Por el formulario, WhatsApp o 682 377 978. Con fotos, medidas o archivo basta."
     }
   ],
   "contactH2": "Hablemos de lo que necesitas",
